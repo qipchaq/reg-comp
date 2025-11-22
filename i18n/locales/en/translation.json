@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "LOGO"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "logout": "Logout",
+    "login": "Login",
+    "profile": "Profile"
+  },
+  "auth": {
+    "email": "Email address",
+    "signIn": "Sign in to your account",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "demoCredentials": "Demo Credentials",
+    "loading": "Loading...",
+    "errors": {
+      "required": "Username and password are required",
+      "invalid": "Invalid username or password"
+    }
+  },
+  "home": {
+    "title": "Welcome to Our Platform",
+    "features": {
+      "fast": {
+        "title": "Lightning Fast",
+        "description": "Experience blazing fast performance with our optimized stack and modern architecture."
+      },
+      "secure": {
+        "title": "Secure & Reliable",
+        "description": "Your data security is our top priority with enterprise-grade encryption and protection."
+      },
+      "customizable": {
+        "title": "Easy to Customize",
+        "description": "Tailor the platform to your needs with our intuitive customization options."
+      }
+    }
+  },
+  "about": {
+    "title": "About Our Project",
+    "subtitle": "Empowering developers and businesses with cutting-edge solutions built on modern technology.",
+    "mission": {
+      "title": "Our Mission",
+      "content1": "We are dedicated to creating innovative solutions that simplify complex problems. Our platform is built with performance, security, and user experience at its core, ensuring that our users can focus on what matters most - their work.",
+      "content2": "Since our founding, we have been committed to pushing the boundaries of what is possible, constantly iterating and improving our offerings based on real user feedback and the latest technological advancements."
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation First",
+        "description": "We are constantly exploring new technologies and methodologies to deliver cutting-edge solutions that keep you ahead of the curve."
+      },
+      "userCentric": {
+        "title": "User-Centric",
+        "description": "Our platform is designed with the end-user in mind, ensuring an intuitive and seamless experience for everyone."
+      }
+    },
+    "team": {
+      "title": "Meet Our Team",
+      "members": [
+        {
+          "name": "Rustam Koshkin",
+          "nameShort": "RK",
+          "role": "Founder & CEO",
+          "bio": "Tech enthusiast with a vision for building impactful products."
+        },
+        {
+          "name": "Sergey Petrov",
+          "nameShort": "SP",
+          "role": "Lead Developer",
+          "bio": "Passionate about clean code and scalable architecture."
+        },
+        {
+          "name": "Anna Sidorova",
+          "nameShort": "AS",
+          "role": "UX Designer",
+          "bio": "Creating beautiful and intuitive user experiences."
+        }
+      ]
+    }
+  }
+}
